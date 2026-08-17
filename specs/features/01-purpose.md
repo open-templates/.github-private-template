@@ -13,6 +13,7 @@ Scaffold a [**`.github-private`**](https://docs.github.com/en/organizations/coll
 | Deliverable | Role |
 |-------------|------|
 | `profile/README.md` | Member-only organization profile (template catalog) |
+| `templates/profile/README.md` | Adopter source copied to `profile/README.md` on init |
 | Root governance docs | `README`, `INSTRUCTIONS`, `CHANGELOG` for maintainers |
 | `.github/` automation | Dependabot, CODEOWNERS, issue/PR templates |
 
