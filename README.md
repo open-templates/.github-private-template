@@ -2,7 +2,7 @@
 
 A **GitHub organization meta-repository template** from [@open-templates](https://github.com/open-templates). Scaffold a private [`.github-private`](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile) repo with a member-only org profile, template catalog starter, Dependabot, CODEOWNERS, and issue/PR scaffolding.
 
-Pair with a public `.github` repo for your visitor-facing org profile.
+Pair with a public [`.github-template`](https://github.com/open-templates/.github-template) repo for your visitor-facing org profile.
 
 ## Quick start
 

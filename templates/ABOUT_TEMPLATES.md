@@ -20,4 +20,6 @@ Copied to the repository root by `./scripts/init-from-template.sh`.
 
 The repository **must** be named `.github-private` in your GitHub organization. Root files keep [@open-templates](https://github.com/open-templates) branding until init runs.
 
+Optional: pair with [`.github-template`](https://github.com/open-templates/.github-template) for the public visitor-facing org profile.
+
 See [docs/init-from-template.md](../docs/init-from-template.md).
